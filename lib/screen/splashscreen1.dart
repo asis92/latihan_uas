@@ -98,10 +98,19 @@ class MySplashscreen extends StatelessWidget {
               ],
             ),
             SizedBox(height: 15),
-            ElevatedButton(
-              onPressed: () {},
-              style: ElevatedButton.styleFrom(backgroundColor: Colors.green),
-              child: Text("Lanjut", style: TextStyle(fontSize: 15.0)),
+            Container(
+              margin: EdgeInsets.only(left: 40, right: 40),
+              child: SizedBox(
+                height: 40,
+                width: double.infinity,
+                child: ElevatedButton(
+                  onPressed: () {},
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.green,
+                  ),
+                  child: Text("Lanjut", style: TextStyle(fontSize: 15.0)),
+                ),
+              ),
             ),
           ],
         ),
