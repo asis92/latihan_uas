@@ -64,7 +64,7 @@ class MySplashscreen extends StatelessWidget {
                   height: 10,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Colors.blueGrey,
+                    color: Colors.blueGrey[100],
                   ),
                 ),
                 SizedBox(width: 10),
@@ -73,7 +73,7 @@ class MySplashscreen extends StatelessWidget {
                   height: 10,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Colors.blueGrey,
+                    color: Colors.blueGrey[100],
                   ),
                 ),
                 SizedBox(width: 10),
@@ -82,7 +82,7 @@ class MySplashscreen extends StatelessWidget {
                   height: 10,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Colors.blueGrey,
+                    color: Colors.blueGrey[100],
                   ),
                 ),
                 SizedBox(width: 10),
@@ -91,11 +91,17 @@ class MySplashscreen extends StatelessWidget {
                   height: 10,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Colors.blueGrey,
+                    color: Colors.blueGrey[100],
                   ),
                 ),
                 SizedBox(width: 10),
               ],
+            ),
+            SizedBox(height: 15),
+            ElevatedButton(
+              onPressed: () {},
+              style: ElevatedButton.styleFrom(backgroundColor: Colors.green),
+              child: Text("Lanjut", style: TextStyle(fontSize: 15.0)),
             ),
           ],
         ),
