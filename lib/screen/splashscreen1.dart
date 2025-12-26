@@ -10,18 +10,21 @@ class MySplashscreen extends StatelessWidget {
         title: const Text("UAS Asis Dwi Saputra"),
         actions: const [],
       ),
-      body: Column(
-        children: [
-          SizedBox(height: 50),
-          Container(
-            width: 250,
-            height: 250,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              color: Colors.blue,
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            SizedBox(height: 50),
+            Container(
+              width: 250,
+              height: 250,
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: Colors.blue,
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
