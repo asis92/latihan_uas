@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:tugas_uas/screen/splashscreen1.dart';
 
 void main() {
   runApp(MyApp());
