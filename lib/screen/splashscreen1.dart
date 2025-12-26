@@ -1,17 +1,15 @@
 import 'package:flutter/material.dart';
 
-class MySplashscreen extends StatefulWidget {
+class MySplashscreen extends StatelessWidget {
   const MySplashscreen({super.key});
 
   @override
-  State<MySplashscreen> createState() => _MySplashscreenState();
-}
-
-class _MySplashscreenState extends State<MySplashscreen> {
-  @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("SplashScreen UAS"), actions: const []),
+      appBar: AppBar(
+        title: const Text("UAS Asis Dwi Saputra"),
+        actions: const [],
+      ),
       body: SingleChildScrollView(
         child: Container(
           padding: const EdgeInsets.all(20.0),
