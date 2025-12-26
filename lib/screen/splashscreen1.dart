@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:lottie/lottie.dart';
 
 class MySplashscreen extends StatelessWidget {
   const MySplashscreen({super.key});
@@ -15,10 +16,16 @@ class MySplashscreen extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Spacer(),
-            SizedBox(height: 50),
+            SizedBox(height: 10),
+            Lottie.asset(
+              "animations/BallSortingPhysics.json",
+              width: 300,
+              height: 300,
+              fit: BoxFit.contain,
+            ),
             Container(
-              width: 250,
-              height: 250,
+              width: 150,
+              height: 150,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 color: Colors.blueGrey,
@@ -28,7 +35,7 @@ class MySplashscreen extends StatelessWidget {
                 ),
               ),
             ),
-            SizedBox(height: 20),
+            SizedBox(height: 10),
             Text(
               "Splash Screen ini dibuat \n oleh Asis Dwi Saputra",
               style: TextStyle(
@@ -37,7 +44,7 @@ class MySplashscreen extends StatelessWidget {
                 fontWeight: FontWeight.bold,
               ),
             ),
-            SizedBox(height: 20),
+            SizedBox(height: 10),
             Text(
               "Dibuat untuk memenuhi nilai UAS",
               textAlign: TextAlign.center,
@@ -47,7 +54,7 @@ class MySplashscreen extends StatelessWidget {
                 fontWeight: FontWeight.bold,
               ),
             ),
-            SizedBox(height: 20),
+            SizedBox(height: 10),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -98,7 +105,7 @@ class MySplashscreen extends StatelessWidget {
                 SizedBox(width: 10),
               ],
             ),
-            SizedBox(height: 15),
+            SizedBox(height: 5),
             Container(
               margin: EdgeInsets.only(left: 40, right: 40),
               child: SizedBox(
@@ -113,7 +120,7 @@ class MySplashscreen extends StatelessWidget {
                 ),
               ),
             ),
-            SizedBox(height: 70),
+            SizedBox(height: 5),
           ],
         ),
       ),
