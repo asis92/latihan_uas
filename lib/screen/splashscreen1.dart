@@ -20,7 +20,20 @@ class MySplashscreen extends StatelessWidget {
               height: 250,
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
-                color: Colors.blue,
+                color: Colors.blueGrey,
+                image: DecorationImage(
+                  image: AssetImage("images/yugioh.png"),
+                  fit: BoxFit.cover,
+                ),
+              ),
+            ),
+            SizedBox(height: 20),
+            Text(
+              "Splash Screen ini dibuat \n oleh Asis Dwi Saputra",
+              style: TextStyle(
+                fontSize: 20.0,
+                color: Colors.blueGrey,
+                fontWeight: FontWeight.bold,
               ),
             ),
           ],
